@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuickBooks Online Bookkeeping Course - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: { primary: '#2CA01C', 'primary-dark': '#248017', ink: '#0a1c2f', canvas: '#f8f9ff', muted: '#404751', line: '#c0c7d3' },
+      fontFamily: { sans: ['Inter', 'sans-serif'] }
+    }
+  }
+};
+</script>
+<style>
+  body { background: #f8f9ff; color: #0a1c2f; font-family: Inter, sans-serif; }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+  .locked-card { position: relative; overflow: hidden; background: rgba(229, 238, 255, .42); border-color: rgba(112, 120, 130, .45); color: rgba(64, 71, 81, .72); }
+  .locked-card::after { content: ''; position: absolute; inset: 0; background: rgba(255, 255, 255, .28); pointer-events: none; }
+  .locked-card > * { position: relative; z-index: 1; }
+  .locked-card a { color: rgba(64, 71, 81, .76); }
+  .locked-action { border: 1px solid rgba(112, 120, 130, .5); background: rgba(255, 255, 255, .45); color: #404751; }
+  .locked-action:hover { background: rgba(255, 255, 255, .75); }
+</style>
+</head>
+<body class="antialiased overflow-x-hidden">
+<header class="sticky top-0 z-50 border-b border-green-800 bg-primary shadow-md">
+  <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-10">
+    <a class="rounded-lg bg-white px-4 py-2 text-sm font-bold text-primary" href="./Front%20Page.html">Go back to main page and avail the training</a>
+    <button class="rounded-2xl bg-white px-3 py-2 text-primary shadow-md" aria-label="Notifications"><span class="material-symbols-outlined">notifications</span></button>
+  </div>
+</header>
+<main>
+<section class="bg-primary px-4 pb-24 pt-12 text-white sm:px-6 lg:px-10">
+  <div class="mx-auto flex max-w-6xl flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
+    <div>
+      <p class="mb-3 text-sm font-bold uppercase tracking-widest text-green-100">Student dashboard</p>
+      <h1 class="text-4xl font-extrabold leading-tight sm:text-5xl">Welcome back, Bookkeeper</h1>
+      <p class="mt-3 max-w-2xl text-lg text-green-50">Your training preview is ready. Full course access is available after enrollment.</p>
+    </div>
+    <div class="w-full rounded-xl border border-white/30 bg-white/10 p-6 backdrop-blur-md lg:w-80">
+      <div class="mb-4 flex justify-between text-sm font-bold"><span>Course access</span><span>Preview</span></div>
+      <div class="mb-5 h-2 overflow-hidden rounded-full bg-white/25"><div class="h-full w-0 bg-white"></div></div>
+      <a class="flex w-full items-center justify-center gap-2 rounded-lg bg-white px-4 py-3 text-sm font-bold text-primary hover:bg-green-50" href="./Front%20Page.html#enroll"><span class="material-symbols-outlined">lock_open</span>Avail the training</a>
+    </div>
+  </div>
+</section>
+<section class="mx-auto -mt-12 mb-8 max-w-6xl px-4 sm:px-6 lg:px-10">
+  <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
+    <a class="locked-card rounded-xl border p-6 text-center" href="Front%20Page.html#enroll"><span class="material-symbols-outlined mb-3 text-4xl">lock</span><strong class="block">Playlists</strong><small>25 lessons locked</small></a>
+    <a class="locked-card rounded-xl border p-6 text-center" href="Front%20Page.html#enroll"><span class="material-symbols-outlined mb-3 text-4xl">lock</span><strong class="block">Activities</strong><small>Exercises locked</small></a>
+    <a class="locked-card rounded-xl border p-6 text-center" href="Front%20Page.html#enroll"><span class="material-symbols-outlined mb-3 text-4xl">lock</span><strong class="block">Certificate</strong><small>Locked</small></a>
+    <a class="locked-card rounded-xl border p-6 text-center" href="Front%20Page.html#enroll"><span class="material-symbols-outlined mb-3 text-4xl">lock</span><strong class="block">Community</strong><small>Locked</small></a>
+    <a class="locked-card rounded-xl border p-6 text-center" href="Front%20Page.html#enroll"><span class="material-symbols-outlined mb-3 text-4xl">lock</span><strong class="block">Job Websites</strong><small>Locked</small></a>
+  </div>
+</section>
+<section class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-10">
+  <div class="mb-8">
+    <h2 class="text-3xl font-bold">Step-by-Step Curriculum</h2>
+    <p class="mt-2 text-muted">Go back to main page and avail the training.</p>
+  </div>
+  <div class="space-y-5">
+    <article class="locked-card rounded-xl border p-6" id="step-1"><div class="flex items-center gap-4"><span class="flex h-9 w-9 items-center justify-center rounded-full bg-gray-400 font-bold text-white">1</span><h3 class="text-2xl font-semibold">Watch the Playlists</h3><span class="ml-auto material-symbols-outlined">lock</span></div><p class="mt-5">The 25-lesson QuickBooks playlist is available after enrollment.</p><a class="locked-action mt-5 inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold" href="Front%20Page.html#enroll">Go to main page and avail the training first <span class="material-symbols-outlined">arrow_forward</span></a></article>
+    <article class="locked-card rounded-xl border p-6" id="step-2"><div class="flex items-center gap-4"><span class="flex h-9 w-9 items-center justify-center rounded-full bg-gray-400 font-bold text-white">2</span><h3 class="text-2xl font-semibold">Complete Activities</h3><span class="ml-auto material-symbols-outlined">lock</span></div><p class="mt-5">Practical exercises and instructor feedback unlock after enrollment.</p><a class="locked-action mt-5 inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold" href="Front%20Page.html#enroll">Go to main page and avail the training first <span class="material-symbols-outlined">arrow_forward</span></a></article>
+    <article class="locked-card rounded-xl border p-6" id="step-3"><div class="flex items-center gap-4"><span class="flex h-9 w-9 items-center justify-center rounded-full bg-gray-400 font-bold text-white">3</span><h3 class="text-2xl font-semibold">Get Your Certificate</h3><span class="ml-auto material-symbols-outlined">lock</span></div><p class="mt-5">Certificate access is reserved for enrolled students who complete the activities.</p><a class="locked-action mt-5 inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold" href="Front%20Page.html#enroll">Go to main page and avail the training first <span class="material-symbols-outlined">arrow_forward</span></a></article>
+    <article class="locked-card rounded-xl border p-6" id="step-4"><div class="flex items-center gap-4"><span class="flex h-9 w-9 items-center justify-center rounded-full bg-gray-400 font-bold text-white">4</span><h3 class="text-2xl font-semibold">Join the Community</h3><span class="ml-auto material-symbols-outlined">lock</span></div><p class="mt-5">The private community is available after your payment is verified.</p><a class="locked-action mt-5 inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold" href="Front%20Page.html#enroll">Go to main page and avail the training first <span class="material-symbols-outlined">arrow_forward</span></a></article>
+    <article class="locked-card rounded-xl border p-6" id="step-5"><div class="flex items-center gap-4"><span class="flex h-9 w-9 items-center justify-center rounded-full bg-gray-400 font-bold text-white">5</span><h3 class="text-2xl font-semibold">Job Opportunities</h3><span class="ml-auto material-symbols-outlined">lock</span></div><p class="mt-5">Career resources and job websites unlock with the complete training.</p><a class="locked-action mt-5 inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold" href="Front%20Page.html#enroll">Go to main page and avail the training first <span class="material-symbols-outlined">arrow_forward</span></a></article>
+  </div>
+</section>
+<footer class="border-t border-gray-300 bg-white px-4 py-8 text-center text-sm text-gray-600">QB MASTERCLASS · Training access is available after enrollment verification.</footer>
+</main>
+</body>
+</html>
